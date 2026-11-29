@@ -6,6 +6,7 @@ I build desktop apps, browser extensions, web tools, and the occasional small th
 
 ## Public projects
 
+- [Rill](https://github.com/KigoJomo/rill) is an Android app that logs M-PESA spending from receipts on its own, asks what each payment was for, and sets a little aside for an Etica money market fund every time you pay. [Open the site](https://rill.kigo.ke).
 - [TickTick Waybar](https://github.com/KigoJomo/ticktick-waybar) puts due-task counts, quick capture, and task completion in Waybar and Walker.
 - [Browser Tweaks](https://github.com/KigoJomo/browser-tweaks) collects my small Chromium and Firefox fixes for GitHub, YouTube, fast.com, and link-opened tabs.
 - [Windows Setup](https://github.com/KigoJomo/windows-setup) automates a quiet Windows 11 install, removes the usual bundled clutter, and installs my development tools.
